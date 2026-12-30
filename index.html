@@ -757,7 +757,7 @@
           An der Baumschule 23<br>
           27721 Ritterhude<br><br>
           Telefon <a class="kontakt-route" href="tel:+494216594806">0421 6594806</a><br>
-          <a class="js-email"></a>
+          <a href="mailto:info@bbi-bark.de">info@bbi-bark.de</a>
         </address>
         <a class="kontakt-route" href="https://www.google.com/maps/search/?api=1&query=An+der+Baumschule+23%2C+27721+Ritterhude" target="_blank" rel="noopener">Route planen</a>
 
@@ -829,7 +829,7 @@
     </div>
     <div>
       <h3 class="footer-heading">Kontakt</h3>
-      <p>Telefon: <a href="tel:+494216594806">0421 6594806</a><br>E-Mail: <a class="js-email"></a></p>
+      <p>Telefon: <a href="tel:+494216594806">0421 6594806</a><br>E-Mail: <a href="mailto:info@bbi-bark.de">info@bbi-bark.de</a></p>
     </div>
     <div>
       <h3 class="footer-heading">Social Media</h3>
@@ -852,12 +852,7 @@
   document.getElementById('year').textContent = new Date().getFullYear();
 
   var navToggle = document.getElementById('navToggle');
-  var EMAIL_USER = 'info', EMAIL_DOMAIN = 'bbi-bark.de';
-  var SITE_EMAIL = EMAIL_USER + '@' + EMAIL_DOMAIN;
-  document.querySelectorAll('.js-email').forEach(function(el){
-    el.textContent = SITE_EMAIL;
-    if (el.tagName === 'A') { el.href = 'mailto:' + SITE_EMAIL; }
-  });
+  var SITE_EMAIL = 'info@bbi-bark.de';
   var PHONE_AREA = '0421', PHONE_NUM = '6594806';
   document.querySelectorAll('.js-tel').forEach(function(el){
     el.textContent = (el.getAttribute('data-pre') || '') + PHONE_AREA + ' ' + PHONE_NUM;

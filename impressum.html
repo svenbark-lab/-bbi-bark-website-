@@ -94,7 +94,7 @@
     <h2>Kontakt</h2>
     <p>
       Telefon: <a href="tel:+494216594806">0421 6594806</a><br>
-      E-Mail: <a class="js-email"></a><br>
+      E-Mail: <a href="mailto:info@bbi-bark.de">info@bbi-bark.de</a><br>
       Internet: <a href="https://bbi-bark.de">www.bbi-bark.de</a>
     </p>
 
@@ -192,7 +192,7 @@
     </div>
     <div>
       <h3 class="footer-heading">Kontakt</h3>
-      <p>Telefon: <a href="tel:+494216594806">0421 6594806</a><br>E-Mail: <a class="js-email"></a></p>
+      <p>Telefon: <a href="tel:+494216594806">0421 6594806</a><br>E-Mail: <a href="mailto:info@bbi-bark.de">info@bbi-bark.de</a></p>
     </div>
     <div>
       <h3 class="footer-heading">Social Media</h3>
@@ -213,12 +213,6 @@
 
 <script>
   document.getElementById('year').textContent = new Date().getFullYear();
-  var EMAIL_USER = 'info', EMAIL_DOMAIN = 'bbi-bark.de';
-  var SITE_EMAIL = EMAIL_USER + '@' + EMAIL_DOMAIN;
-  document.querySelectorAll('.js-email').forEach(function(el){
-    el.textContent = SITE_EMAIL;
-    if (el.tagName === 'A') { el.href = 'mailto:' + SITE_EMAIL; }
-  });
 </script>
 </body>
 </html>

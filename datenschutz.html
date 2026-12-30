@@ -69,7 +69,7 @@
     <p>
       BBI Bark GmbH &amp; Co. Bauplanungs- und Immobilien KG<br>
       An der Baumschule 23, 27721 Ritterhude<br>
-      E-Mail: <a class="js-email"></a><br>
+      E-Mail: <a href="mailto:info@bbi-bark.de">info@bbi-bark.de</a><br>
       Telefon: 0421 6594806
     </p>
 
@@ -121,7 +121,7 @@
     <p>
       Das Kontaktformular auf dieser Website übermittelt die eingegebenen Daten nicht an unseren
       Server. Beim Absenden öffnet sich stattdessen Ihr lokales E-Mail-Programm mit einer
-      vorausgefüllten Nachricht an <a class="js-email"></a>. Ob und wann diese E-Mail tatsächlich versendet
+      vorausgefüllten Nachricht an <a href="mailto:info@bbi-bark.de">info@bbi-bark.de</a>. Ob und wann diese E-Mail tatsächlich versendet
       wird, entscheiden Sie selbst. Die von Ihnen anschließend versendeten Daten (Name, E-Mail-Adresse,
       Nachricht) verarbeiten wir ausschließlich zur Bearbeitung Ihrer Anfrage, auf Grundlage von
       Art. 6 Abs. 1 lit. b DSGVO (vorvertragliche Maßnahmen) bzw. lit. f DSGVO (berechtigtes Interesse
@@ -177,7 +177,7 @@
     </div>
     <div>
       <h3 class="footer-heading">Kontakt</h3>
-      <p>Telefon: <a href="tel:+494216594806">0421 6594806</a><br>E-Mail: <a class="js-email"></a></p>
+      <p>Telefon: <a href="tel:+494216594806">0421 6594806</a><br>E-Mail: <a href="mailto:info@bbi-bark.de">info@bbi-bark.de</a></p>
     </div>
     <div>
       <h3 class="footer-heading">Social Media</h3>
@@ -198,12 +198,6 @@
 
 <script>
   document.getElementById('year').textContent = new Date().getFullYear();
-  var EMAIL_USER = 'info', EMAIL_DOMAIN = 'bbi-bark.de';
-  var SITE_EMAIL = EMAIL_USER + '@' + EMAIL_DOMAIN;
-  document.querySelectorAll('.js-email').forEach(function(el){
-    el.textContent = SITE_EMAIL;
-    if (el.tagName === 'A') { el.href = 'mailto:' + SITE_EMAIL; }
-  });
 </script>
 </body>
 </html>
